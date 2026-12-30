@@ -6,6 +6,12 @@
 
 **[打开交互演示](https://yyywlei.github.io/ShopIsle/)**　·　[浏览版式示例](https://yyywlei.github.io/ShopIsle/#templates)　·　[查看工作台界面](https://yyywlei.github.io/ShopIsle/#screens)　·　[回顾版本演进](https://yyywlei.github.io/ShopIsle/#versions)
 
+## [v2.9.0 · 新版店铺总览](https://yyywlei.github.io/ShopIsle/#v2.9.0)
+
+点击统计卡筛选店铺，按品牌首字定位，再对照正文和隐藏页的进度条。任务中心、设置和表单采用统一样式。[查看深色紧凑模式](assets/v290/dark.png)。
+
+![ShopIsle 店屿 2.9.0 · 使用模拟店铺的桌面截图](assets/v290/home.png)
+
 ## [v2.8.0 · 20 组母版，100 套版式](https://yyywlei.github.io/ShopIsle/#v2.8.0)
 
 在模板中心搜索母版名，就能看到同组的 5 种变化。商品区可以用主图突出单品，也可以用横向列表方便比较。原版式编号和收藏继续可用。
@@ -21,7 +27,6 @@ ShopIsle 店屿 是面向跨境电商运营的 Windows 桌面工具。它把店�
 - 默认同步装修结账草稿。切换批次会回到草稿模式，主题只保留未发布副本。发布结账配置仍需单独选择并确认。
 - 已核验的主题遇到程序组件升级时自动跳过。只有结账待补时，预检只安排结账。店铺资料、商品表或 Logo 变化仍会提示审阅。
 
-![ShopIsle 店屿 · 示例批次](assets/v271/home.png)
 
 ## [试算商品分配](https://yyywlei.github.io/ShopIsle/#v2.7.0)
 

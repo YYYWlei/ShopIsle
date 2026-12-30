@@ -1,7 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const screens=[
-  ['home','总览','默认同步结账草稿，两家示例店铺待核验。'],
+  ['home','总览','16 家店铺中，10 家已核验，2 家执行中，2 家需核对，2 家待处理。'],
   ['dark','深色','深色界面配合紧凑行高，让同一屏放下更多店铺。'],
   ['gallery','模板','100 套首页版式，可按行业、图位和名称筛选。'],
   ['recommend','选模','两张独立样图，三种候选版式，图位缺口逐款列出。'],
@@ -10,7 +10,7 @@ const screens=[
   ['costs','成本','根据自填单价估算用量成本，查看近七天或八周走势。']
 ];
 function screenshot(key){
-  if(key==='home')return 'assets/v271/home.png';
+  if(key==='home'||key==='dark')return 'assets/v290/'+key+'.png';
   const group=['home','dark','recommend','inspect','inspect-mobile'].includes(key)?'v241':'v24';
   return 'assets/'+group+'/'+key+'.png';
 }
@@ -20,7 +20,7 @@ function showScreen(idx){
   const [key,name,caption]=screens[current];
   $('#screenImage').src=screenshot(key);
   $('#screenImage').alt='ShopIsle 店屿 · '+name+'界面';
-  $('#screenCaption').textContent=(key==='home'?'v2.7.1':'历史版本')+' · 模拟数据　'+caption;
+  $('#screenCaption').textContent=(key==='home'||key==='dark'?'v2.9.0':'历史版本')+' · 模拟数据　'+caption;
   $$('#screenTabs button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
 }
 screens.forEach((row,i)=>{
@@ -133,6 +133,7 @@ function move(step){
   const n=mode==='template'?filtered.length:screens.length;
   position=(position+step+n)%n;viewer();
 }
+$$('.views290 button').forEach(button=>button.onclick=()=>openViewer('screen',Number(button.dataset.view)));
 $('#screenButton').onclick=()=>openViewer('screen',current);
 $$('.mini').forEach(b=>b.onclick=()=>{
   single={title:b.querySelector('img').alt,url:b.dataset.pic};

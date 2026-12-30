@@ -4,20 +4,26 @@
 
 *One workspace for many stores, each with its own identity.*
 
-**[打开交互演示](https://yyywlei.github.io/ShopIsle/)**　·　[浏览新增模板](https://yyywlei.github.io/ShopIsle/#templates)　·　[查看工作台界面](https://yyywlei.github.io/ShopIsle/#screens)　·　[回顾版本演进](https://yyywlei.github.io/ShopIsle/#versions)
+**[打开交互演示](https://yyywlei.github.io/ShopIsle/)**　·　[浏览版式示例](https://yyywlei.github.io/ShopIsle/#templates)　·　[查看工作台界面](https://yyywlei.github.io/ShopIsle/#screens)　·　[回顾版本演进](https://yyywlei.github.io/ShopIsle/#versions)
 
-从 v1.1.0 到 **v2.7.1**，首页版式由 36 套增至 100 套。现在可以为每家店比较三款候选方案，改版后再对照手机与电脑上的两次巡检截图。
+## [v2.8.0 · 20 组母版，100 套版式](https://yyywlei.github.io/ShopIsle/#v2.8.0)
+
+在模板中心搜索母版名，就能看到同组的 5 种变化。商品区可以用主图突出单品，也可以用横向列表方便比较。原版式编号和收藏继续可用。
+
+**2.7.2** 修复了首页只剩「View all」按钮的问题。没有可展示商品时，推荐区连同标题和按钮一起隐藏。
+
+[查看按系列整理的更新记录](CHANGELOG.md)
 
 ShopIsle 店屿 是面向跨境电商运营的 Windows 桌面工具。它把店铺资料、主题副本、多语言页面和结账配置放在同一个批次里，分别记录每家店、每个步骤的进度。
 
-## v2.7.1 · ShopIsle 店屿
+## 主题副本与结账草稿
 
 - 默认同步装修结账草稿。切换批次会回到草稿模式，主题只保留未发布副本。发布结账配置仍需单独选择并确认。
 - 已核验的主题遇到程序组件升级时自动跳过。只有结账待补时，预检只安排结账。店铺资料、商品表或 Logo 变化仍会提示审阅。
 
 ![ShopIsle 店屿 · 示例批次](assets/v271/home.png)
 
-## [v2.7.0 · 试算商品分配](https://yyywlei.github.io/ShopIsle/#v2.7.0)
+## [试算商品分配](https://yyywlei.github.io/ShopIsle/#v2.7.0)
 
 从 1,200 件商品中给四个品牌各分 200 件，还剩 400 件。桌面版支持逐品牌指定数量、均衡分类、保留变体和图片续行，并回读每份 XLSX 和 CSV。商品分配与装修读取互相独立。
 
@@ -33,7 +39,7 @@ P3 待办：用商品图片和多语言字幕批量生成宣传视频，视频�
 
 [![手机视口的两次模拟巡检记录，红框定位左侧异常按钮](assets/v241/inspect-mobile.png)](assets/v241/inspect-mobile.png)
 
-该版本还支持按列排序、导出当前范围、识别重复样图和提示图位缺口。[查看 20 个版本的更新记录](CHANGELOG.md)。
+该版本还支持按列排序、导出当前范围、识别重复样图和提示图位缺口。[查看更新记录](CHANGELOG.md)。
 
 ## 2.4 系列功能
 
@@ -53,18 +59,6 @@ P3 待办：用商品图片和多语言字幕批量生成宣传视频，视频�
 ## 从补齐一页资料，到对比两次改版
 
 [体验早期四步演示](https://yyywlei.github.io/ShopIsle/walkthrough.html)，跟随法国市场的虚构店铺 Rue-lin，找出配送政策与退换货页缺少的字段。其他店铺已经完成的进度会保留。
-
-| 版本 | 工作方式的变化 |
-| --- | --- |
-| [v1.1.0](assets/workbench.png) | 按店查看主题和页面进度，定位缺项。支持 36 套版式、7 组市场与语言，每店规划 12 类页面。 |
-| v1.2.0 至 v1.9.7 | 逐步加入市场切换、批次预检、断点续做、主题增量更新和结账结果核对。版式增至 42 款。 |
-| [v2.0.0](assets/v20/home.png) | 状态卡直接筛选店铺，模板中心统一选款。默认仅装修副本，发布结账配置需明确选择。 |
-| [v2.4.0](assets/v24/home.png) | 加入三款推荐、双端巡检、截图对比和成本趋势，版式增至 100 款。 |
-| [v2.4.1](assets/v241/inspect.png) | 巡检可跳转到问题位置。增加批次排序、按范围导出和损坏批次提示。 |
-| [v2.7.0](https://yyywlei.github.io/ShopIsle/#v2.7.0) | 按品牌指定商品件数，加入主题增量检查和政策文档对照。 |
-| [v2.7.1](assets/v271/home.png) | 采用 ShopIsle 店屿品牌，默认同步结账草稿，跳过已完成的主题。 |
-
-[逐版查看更新记录](CHANGELOG.md)　·　[查看早期页面缺项示例](assets/pages.png)
 
 ## 工作台如何处理一次装修
 

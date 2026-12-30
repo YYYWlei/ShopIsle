@@ -2,10 +2,10 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102338">
-<meta name="description" content="ShopIsle 店屿 多店铺建站工作台的版本历程与桌面实拍。体验 v2.7.0 商品分配示例，浏览首页版式，按行业筛选并切换电脑与手机视图。">
-<title>ShopIsle 店屿 v2.7.1 · 版本历程与交互演示</title>
-<link rel="stylesheet" href="studio.css?v=271"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
-<script defer src="catalog.js"></script><script defer src="studio.js?v=271"></script>
+<meta name="description" content="ShopIsle 店屿 v2.8.0，浏览 20 组母版、100 套首页版式，试用商品分配和巡检定位演示。">
+<title>ShopIsle 店屿 v2.8.0 · 版本历程与交互演示</title>
+<link rel="stylesheet" href="studio.css?v=280"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
+<script defer src="catalog.js"></script><script defer src="studio.js?v=280"></script>
 </head><body>
 <a href="#versions" class="skip">跳到版本历程</a>
 <nav aria-label="主导航"><div class="wrap navrow">
@@ -14,7 +14,7 @@
 <a class="git" href="https://github.com/YYYWlei/ShopIsle">GitHub ↗</a></div></nav>
 <main>
 <header id="screens"><div class="wrap hero">
-<div class="intro"><div class="eyebrow"><span class="tag">v2.7.1</span> WINDOWS 多店铺建站工作台</div>
+<div class="intro"><div class="eyebrow"><span class="tag">v2.8.0</span> WINDOWS 多店铺建站工作台</div>
 <h1>ShopIsle <em>店屿</em></h1>
 <p><strong>一店一屿，自成风景。</strong><br><span lang="en">One workspace for many stores, each with its own identity.</span></p>
 <div class="buttons"><a class="primary" href="#versions">查看版本更新 <span aria-hidden="true">↓</span></a><a class="secondary" href="#templates">浏览新增版式 <span aria-hidden="true">↗</span></a></div>
@@ -27,27 +27,28 @@
 </div>
 </div></header>
 <section class="wrap chapter" id="versions">
-<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 20 个版本的变化。包含本地开发里程碑。</p></div>
-<a class="arrow" href="https://github.com/YYYWlei/ShopIsle/blob/main/CHANGELOG.md">完整版本记录 ↗</a></div>
-<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.7.1" data-release="v2.7.1"><span>v2.7.1</span><b>店屿与结账草稿</b></a>
-<a href="#v2.7.0" data-release="v2.7.0"><span>v2.7.0</span><b>商品分配与装修核验</b></a>
-<a href="#v2.4.1" data-release="v2.4.1"><span>v2.4.1</span><b>截图定位与故障恢复</b></a>
-<a href="#v2.4.0" data-release="v2.4.0"><span>v2.4.0</span><b>智能选模与双端巡检</b></a>
-<a href="#v2.0.0" data-release="v2.0.0"><span>v2.0.0</span><b>店铺总览与模板中心</b></a>
-<a href="#v1.9.7" data-release="v1.9.7"><span>v1.9.7</span><b>六款首屏与批量提速</b></a>
-<a href="#v1.9.6" data-release="v1.9.6"><span>v1.9.6</span><b>页脚支付方式</b></a>
-<a href="#v1.9.0" data-release="v1.9.0"><span>v1.9.0–1.9.5</span><b>任务队列与中断恢复</b></a>
-<a href="#v1.8.0" data-release="v1.8.0"><span>v1.8.0</span><b>增量更新与并行管理</b></a>
-<a href="#v1.2.0" data-release="v1.2.0"><span>v1.2.0–1.5.0</span><b>市场切换与批次预检</b></a>
-<a href="#v1.1.0" data-release="v1.1.0"><span>v1.1.0</span><b>早期交互演示</b></a></div>
-<div id="notes"><article class="note" id="v2.7.1"><div class="tag">v2.7.1　·　当前版本</div>
-<h3>主题已完成，只补结账草稿</h3>
-<p>一批店铺中，六家已完成，两家还缺结账草稿。再次装修时，工作台会跳过已完成的店铺，只为剩下两家安排结账。</p>
-<ul><li><b>默认存草稿</b><span>新任务默认同步装修结账草稿，主题保留未发布副本。发布结账配置需要单独选择并确认。</span></li>
-<li><b>保留已有装修</b><span>仅程序组件升级时跳过已核验的主题。店铺资料、商品表或 Logo 有变动时仍会提示审阅。</span></li></ul>
-<a class="mini" href="#screens/home"><img src="assets/v271/home.png" alt="店屿模拟批次"><span>查看新版工作台与结账选项 ↗</span></a></article>
-<article class="note" id="v2.7.0"><div class="tag">v2.7.0</div>
-<h3>1,200 件商品，四个品牌怎么分？</h3>
+<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>按系列查看主要变化，点选版本体验对应功能。</p></div>
+<a class="arrow" href="https://github.com/YYYWlei/ShopIsle/blob/main/CHANGELOG.md">更新摘要 ↗</a></div>
+<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.8.0" data-release="v2.8.0"><span>v2.8.0</span><b>20 组母版与 100 套版式</b></a>
+<a href="#v2.7.2" data-release="v2.7.2"><span>v2.7 系列</span><b>商品分配与首页修复</b></a>
+<a href="#v2.4.1" data-release="v2.4.1"><span>v2.4 系列</span><b>模板推荐与巡检定位</b></a>
+<a href="#v2.0.0" data-release="v2.0.0"><span>v2.0</span><b>店铺总览与模板中心</b></a>
+<a href="#v1.9.7" data-release="v1.9.7"><span>v1.9 系列</span><b>页面恢复与结账核验</b></a>
+<a href="#v1.8.0" data-release="v1.8.0"><span>v1.8</span><b>主题增量更新</b></a>
+<a href="#v1.2.0" data-release="v1.2.0"><span>v1.2–1.5</span><b>市场切换与批次预检</b></a>
+<a href="#v1.1.0" data-release="v1.1.0"><span>v1.1</span><b>早期交互演示</b></a>
+</div>
+<div id="notes"><article class="note" id="v2.8.0"><div class="tag">v2.8.0　·　当前版本</div>
+<h3>同一组母版，五种商品陈列</h3>
+<p>100 套版式分为 20 组。选择母版，比较五个版本的商品排布。模板中心可直接搜索组名，原有编号和收藏继续可用。</p>
+<div class="familyHead"><label for="family">选择母版</label><select id="family"><option value="0">林荫庭院</option><option value="1">剪贴画册</option><option value="2">工程网格</option><option value="3">软弧乐园</option><option value="4">白墙艺馆</option><option value="5">机械工坊</option><option value="6">独立刊物</option><option value="7">夜间展厅</option><option value="8">色彩样本</option><option value="9">高定织物</option><option value="10">都市动线</option><option value="11">建筑剖面</option><option value="12">缎带衣橱</option><option value="13">海岸邮局</option><option value="14">林间慢调</option><option value="15">精密视窗</option><option value="16">长桌食集</option><option value="17">轻纱居室</option><option value="18">积木市集</option><option value="19">路线手册</option></select></div>
+<div id="variants" aria-live="polite"></div>
+<p class="diagramHint">商品区布局示意 · 实际排版还会随屏幕宽度和商品数量调整。</p></article>
+<article class="note" id="v2.7.2"><div class="tag">v2.7.0–2.7.2</div>
+<h3>按需分配商品，隐藏空推荐区</h3>
+<p><b>2.7.2</b> 修复了首页只剩「View all」按钮的问题。找不到系列时可通过商品 Handle 查找，去重后仍没有商品就隐藏推荐区。</p>
+<p><b>2.7.1</b> 默认同步结账草稿，跳过已核验步骤。主题只装修副本，发布结账配置需单独确认。</p>
+<h4>2.7.0 · 试算四个品牌的商品分配</h4>
 <p>拖动滑块试算每个品牌的件数。同一商品的变体和图片续行始终一起分配。示例按四个品牌等量抽取，品牌之间不重复。</p>
 <div class="allocation">
 <label for="amount">每个品牌 <strong id="each">200</strong> 件</label>
@@ -60,7 +61,7 @@
 <li><b>装修核验</b><span>对比主题修改前后的代码检查结果，拦截新增错误。核对政策正文，支持 Word 和文字版 PDF 对照。</span></li>
 </ul>
 <p><b>P3 待办</b>　用商品图片和多语言字幕批量生成宣传视频，视频任务独立运行。</p></article>
-<article class="note" id="v2.4.1"><div class="tag">v2.4.1</div>
+<article class="note" id="v2.4.1"><div class="tag">v2.4 系列</div><p>版式从 42 套增至 100 套，加入三款推荐、双端巡检和截图定位。</p>
 <h3>在截图上找到出问题的按钮</h3>
 <p>示例店铺的首页有一个空链接。选择巡检报告中的问题，截图会滚动到对应的按钮，并用编号框标出它的位置。</p>
 <ul>
@@ -71,18 +72,18 @@
 </ul>
 <button class="mini capture" aria-label="放大手机端异常链接定位示例" data-pic="assets/v241/inspect-mobile.png"><img loading="lazy" src="assets/v241/inspect-mobile.png" alt="手机端模拟巡检的红框标出一个空链接"><span>手机端对比 · 放大查看异常按钮　↗</span></button>
 <a class="arrow" href="#screens/inspect">切换到桌面巡检 ↗</a></article>
-<article class="note" id="v2.4.0"><div class="tag">v2.4.0</div><h3>从选版式到对比改版效果</h3><p>先从三套候选里选出适合商品的首页，再用桌面和手机两种尺寸复查同一店铺的前后变化。</p><ul><li><b>新增 58 套</b><span>首页版式从 42 套增至 100 套，可按 12 个行业、图位数和名称筛选。</span></li><li><b>智能选模</b><span>按商品品类、图数和比例推荐三款。可用本地参考图匹配配色，也能单独确认使用 AI 精排。</span></li><li><b>截图对比</b><span>只读巡检未发布副本首页，检查破图、横向溢出、占位文字和按钮遮挡。首次留存基线，后续对比同店截图。</span></li><li><b>成本中心</b><span>按自填单价估算各店用量与费用，查看近 7 天或 8 周走势。</span></li><li><b>操作保护</b><span>支持撤销最近一次本地选模，备份保留可核对的结账操作记录。增加深色模式、列宽和快捷入口设置。</span></li></ul><button class="mini capture" aria-label="放大同一家示例店铺的两次桌面巡检" data-pic="assets/v24/inspect.png"><img loading="lazy" src="assets/v24/inspect.png" alt="同一家示例店铺的两次桌面巡检"><span>同一家示例店铺的两次桌面巡检　↗</span></button><a class="arrow" href="#templates">查看新版式　↗</a></article>
+
 <article class="note" id="v2.0.0"><div class="tag">v2.0.0</div><h3>把同一批店铺的进度放到一屏</h3><p>原来要逐行查找的待办，现在点击状态卡就能筛出。全选仅覆盖当前列表，被筛掉的店铺会取消勾选。</p><ul><li><b>店铺总览</b><span>按品牌、邮箱、域名和版式组合搜索，定位异常店铺。</span></li><li><b>模板中心</b><span>42 套版式都能看缩略图，支持收藏、筛选和批量应用。</span></li><li><b>执行方式</b><span>首页默认只装修副本。结账草稿和发布分开选择，重试不会扩大上次的授权。</span></li><li><b>装修规划</b><span>相似度计算移到后台，可以停止任务或导出完整对比。</span></li></ul><button class="mini capture" aria-label="放大v2.0.0 的批次总览与状态卡" data-pic="assets/v20/home.png"><img loading="lazy" src="assets/v20/home.png" alt="v2.0.0 的批次总览与状态卡"><span>v2.0.0 的批次总览与状态卡　↗</span></button><a class="arrow" href="assets/v20/gallery.png">查看当时的模板中心　↗</a></article>
-<article class="note" id="v1.9.7"><div class="tag">v1.9.7</div><h3>从 36 套到 42 套</h3><p>艺廊单品、夜幕画刊、数码矩阵、暖木长廊、鲜果拼盘和色谱橱窗加入模板库。</p><ul><li><b>版式速选</b><span>添加和编辑店铺时，可以从六款首屏示意图直接选择。</span></li><li><b>批量处理</b><span>表格只刷新有变化的行，不同店铺的独立任务优先并行。</span></li><li><b>断点保护</b><span>备份按块读写。先保存结账核验结果，再清理回执。</span></li></ul><button class="mini capture" aria-label="放大v1.9.7 新增的艺廊单品首屏示例" data-pic="assets/v197/gallery.png"><img loading="lazy" src="assets/v197/gallery.png" alt="v1.9.7 新增的艺廊单品首屏示例"><span>v1.9.7 新增的艺廊单品首屏示例　↗</span></button><a class="arrow" href="#screens/gallery">查看新版模板中心　↗</a></article>
-<article class="note" id="v1.9.6"><div class="tag">v1.9.6</div><h3>让支付图标跟随店铺和市场</h3><p>同一品牌在不同市场可用的支付方式可能不同。资料表负责顺序，实际展示还要看当前地区与币种。</p><ul><li><b>去重排序</b><span>按本店资料中填写的顺序去重，未识别的方式自动跳过。</span></li><li><b>按市场展示</b><span>仅展示 Shopify 在当前环境支持的支付图标，没有匹配项时保留版权信息。</span></li><li><b>增量应用</b><span>修改资料后可以单独更新主题副本，升级工作台不会直接修改店铺。</span></li></ul><a class="arrow" href="walkthrough.html">查看流程演示　↗</a></article>
-<article class="note" id="v1.9.0"><div class="tag">v1.9.0–1.9.5</div><h3>让中断的工作接得上</h3><p>任务中心按店铺跟踪进度。遇到保存超时，先确认上次操作是否成功。</p><ul><li><b>v1.9.0</b><span>跨批次搜索、暂停和调整优先顺序。支持按页续做、对比正文和单店恢复。</span></li><li><b>v1.9.1</b><span>页面保存后回读超时，重试读取，避免再次提交。</span></li><li><b>v1.9.2</b><span>比对已保存页面的身份、链接、正文和标签结构，指出冲突字段。</span></li><li><b>v1.9.3</b><span>结账草稿核验后可选择发布，主题仍保留为未发布副本。</span></li><li><b>v1.9.4</b><span>当时将核验后发布结账设为默认勾选。v2.0 起改为默认仅装修副本。</span></li><li><b>v1.9.5</b><span>识别发布确认弹窗，重试先核对原配置，状态不明确时交由人工确认。</span></li></ul><a class="arrow" href="assets/pages.png">查看早期页面示例　↗</a></article>
+<article class="note" id="v1.9.7"><div class="tag">v1.9 系列</div><h3>中断后只补未完成的步骤</h3><p>重试前回读已保存页面和结账状态，减少重复创建。页脚按店铺资料和实际支持的支付方式筛选图标。</p><p>艺廊单品、夜幕画刊、数码矩阵、暖木长廊、鲜果拼盘和色谱橱窗加入模板库。</p><ul><li><b>版式速选</b><span>添加和编辑店铺时，可以从六款首屏示意图直接选择。</span></li><li><b>批量处理</b><span>表格只刷新有变化的行，不同店铺的独立任务优先并行。</span></li><li><b>断点保护</b><span>备份按块读写。先保存结账核验结果，再清理回执。</span></li></ul><button class="mini capture" aria-label="放大v1.9.7 新增的艺廊单品首屏示例" data-pic="assets/v197/gallery.png"><img loading="lazy" src="assets/v197/gallery.png" alt="v1.9.7 新增的艺廊单品首屏示例"><span>v1.9.7 新增的艺廊单品首屏示例　↗</span></button><a class="arrow" href="#screens/gallery">查看新版模板中心　↗</a></article>
+
+
 <article class="note" id="v1.8.0"><div class="tag">v1.8.0</div><h3>只更新发生变化的文件</h3><p>工作台记录上次核验的文件，比较当前副本和新构建结果，保留人工修改。</p><ul><li><b>差异检查</b><span>历史基线缺失、出现人工修改或存在未确认写入时暂停覆盖。</span></li><li><b>并行任务</b><span>不同店铺可并行，共用店铺或授权环境的操作依次执行。</span></li><li><b>本地管理</b><span>增加装修规划、用量统计、备份恢复与质量检查。</span></li></ul><a class="arrow" href="https://github.com/YYYWlei/ShopIsle/blob/main/CHANGELOG.md">查看更新记录　↗</a></article>
 <article class="note" id="v1.2.0"><div class="tag">v1.2.0–1.5.0</div><h3>把跨市场的重复工作拆成步骤</h3><p>先整理店铺资料，再规划页面、切换市场和核对待办。不同市场保留各自的副本和进度。</p><ul><li><b>v1.2.0</b><span>规划 12 类页面的标题、路径和分组，正文与主题分开记录进度。</span></li><li><b>v1.3.0</b><span>切换市场会新建独立批次，保留原批次。</span></li><li><b>v1.4.0</b><span>按品牌从表格中匹配店铺经营资料。</span></li><li><b>v1.4.1</b><span>按已核实的页面记录续做，导航中断后仅补核对。</span></li><li><b>v1.5.0</b><span>增加本地批次预检、历史版本和检查点，先处理未确认的提交。</span></li></ul><a class="arrow" href="assets/pages.png">查看页面示例　↗</a></article>
 <article class="note" id="v1.1.0"><div class="tag">v1.1.0</div><h3>从五家店的法国市场批次开始</h3><p>初版演示用五家虚构店铺，呈现从选店、准备主题、补齐页面资料到交付核对的四步流程。</p><ul><li><b>36 套版式</b><span>批次内优先分配较少使用的版式。</span></li><li><b>7 组市场</b><span>覆盖英语、葡萄牙语、德语、法语、荷兰语、意大利语和西班牙语。</span></li><li><b>12 类页面</b><span>逐页标记配送、退换货等资料缺项，保留已经完成的工作。</span></li></ul><button class="mini capture" aria-label="放大v1.1.0 演示批次中的五家虚构店铺" data-pic="assets/workbench.png"><img loading="lazy" src="assets/workbench.png" alt="v1.1.0 演示批次中的五家虚构店铺"><span>v1.1.0 演示批次中的五家虚构店铺　↗</span></button><a class="arrow" href="walkthrough.html">体验原版四步演示　↗</a></article></div></div>
 </section>
 <section id="templates"><div class="wrap chapter">
-<div class="sectionTitle"><div><small>02　/　TEMPLATE GALLERY</small><h2>58 款新增版式</h2>
-<p>按行业筛选，点击图片放大。首屏使用示例商品渲染，电脑和手机视图可切换。</p></div>
+<div class="sectionTitle"><div><small>02　/　TEMPLATE GALLERY</small><h2>58 款历史版式示例</h2>
+<p>以下为 2.4 系列的示例图。按行业筛选，点击图片放大。首屏使用示例商品渲染，电脑和手机视图可切换。</p></div>
 <div class="device" role="group" aria-label="切换画廊尺寸"><button data-device="d" aria-pressed="true">电脑</button><button data-device="m" aria-pressed="false">手机</button></div>
 </div>
 <div class="filters"><label>行业<select id="industry"><option value="">全部行业</option></select></label>

@@ -2,34 +2,35 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102338">
-<meta name="description" content="Shopify Studio 多店铺建站工作台的版本历程与桌面实拍。体验 v2.7.0 商品分配示例，浏览首页版式，按行业筛选并切换电脑与手机视图。">
-<title>Shopify Studio v2.7.0 · 版本历程与交互演示</title>
-<link rel="stylesheet" href="studio.css?v=270"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
-<script defer src="catalog.js"></script><script defer src="studio.js?v=270"></script>
+<meta name="description" content="ShopIsle 店屿 多店铺建站工作台的版本历程与桌面实拍。体验 v2.7.0 商品分配示例，浏览首页版式，按行业筛选并切换电脑与手机视图。">
+<title>ShopIsle 店屿 v2.7.1 · 版本历程与交互演示</title>
+<link rel="stylesheet" href="studio.css?v=271"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
+<script defer src="catalog.js"></script><script defer src="studio.js?v=271"></script>
 </head><body>
 <a href="#versions" class="skip">跳到版本历程</a>
 <nav aria-label="主导航"><div class="wrap navrow">
-<a class="brand" href="#screens"><img width="35" height="35" src="assets/studio.svg" alt="">Shopify Studio</a>
+<a class="brand" href="#screens"><img width="35" height="35" src="assets/studio.svg" alt="">ShopIsle 店屿</a>
 <div class="navlinks"><a href="#versions">版本历程</a><a href="#templates">模板画廊</a><a href="walkthrough.html">流程演示</a></div>
 <a class="git" href="https://github.com/YYYWlei/shopify-studio-showcase">GitHub ↗</a></div></nav>
 <main>
 <header id="screens"><div class="wrap hero">
-<div class="intro"><div class="eyebrow"><span class="tag">v2.7.0</span> WINDOWS 桌面应用</div>
-<h1>Shopify 多店铺<br><em>建站工作台</em></h1>
-<p>按品牌分配商品，为每家店挑选版式。装修前后核对主题代码与政策信息，按店跟踪进度。</p>
+<div class="intro"><div class="eyebrow"><span class="tag">v2.7.1</span> WINDOWS 多店铺建站工作台</div>
+<h1>ShopIsle <em>店屿</em></h1>
+<p><strong>一店一屿，自成风景。</strong><br><span lang="en">One workspace for many stores, each with its own identity.</span></p>
 <div class="buttons"><a class="primary" href="#versions">查看版本更新 <span aria-hidden="true">↓</span></a><a class="secondary" href="#templates">浏览新增版式 <span aria-hidden="true">↗</span></a></div>
 <div class="stats"><div><strong>100</strong>首页版式</div><div><strong>12</strong>行业分类</div><div><strong>7</strong>市场语言组合</div></div>
 </div>
 <div class="product">
 <div class="tabs" id="screenTabs" role="group" aria-label="切换功能截图"></div>
-<button id="screenButton" class="capture" aria-label="放大当前工作台截图"><img id="screenImage" width="1380" height="820" src="assets/v241/home.png" alt="店铺总览"><span class="zoom" aria-hidden="true">↗</span></button>
+<button id="screenButton" class="capture" aria-label="放大当前工作台截图"><img id="screenImage" width="1440" height="840" src="assets/v271/home.png" alt="店铺总览"><span class="zoom" aria-hidden="true">↗</span></button>
 <p class="caption" id="screenCaption" aria-live="polite">桌面截图使用演示数据，页面不连接店铺。</p>
 </div>
 </div></header>
 <section class="wrap chapter" id="versions">
-<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 19 个版本的变化。包含本地开发里程碑。</p></div>
+<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 20 个版本的变化。包含本地开发里程碑。</p></div>
 <a class="arrow" href="https://github.com/YYYWlei/shopify-studio-showcase/blob/main/CHANGELOG.md">完整版本记录 ↗</a></div>
-<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.7.0" data-release="v2.7.0"><span>v2.7.0</span><b>商品分配与装修核验</b></a>
+<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.7.1" data-release="v2.7.1"><span>v2.7.1</span><b>店屿与结账草稿</b></a>
+<a href="#v2.7.0" data-release="v2.7.0"><span>v2.7.0</span><b>商品分配与装修核验</b></a>
 <a href="#v2.4.1" data-release="v2.4.1"><span>v2.4.1</span><b>截图定位与故障恢复</b></a>
 <a href="#v2.4.0" data-release="v2.4.0"><span>v2.4.0</span><b>智能选模与双端巡检</b></a>
 <a href="#v2.0.0" data-release="v2.0.0"><span>v2.0.0</span><b>店铺总览与模板中心</b></a>
@@ -39,7 +40,13 @@
 <a href="#v1.8.0" data-release="v1.8.0"><span>v1.8.0</span><b>增量更新与并行管理</b></a>
 <a href="#v1.2.0" data-release="v1.2.0"><span>v1.2.0–1.5.0</span><b>市场切换与批次预检</b></a>
 <a href="#v1.1.0" data-release="v1.1.0"><span>v1.1.0</span><b>早期交互演示</b></a></div>
-<div id="notes"><article class="note" id="v2.7.0"><div class="tag">v2.7.0　·　当前版本</div>
+<div id="notes"><article class="note" id="v2.7.1"><div class="tag">v2.7.1　·　当前版本</div>
+<h3>主题已完成，只补结账草稿</h3>
+<p>一批店铺中，六家已完成，两家还缺结账草稿。再次装修时，工作台会跳过已完成的店铺，只为剩下两家安排结账。</p>
+<ul><li><b>默认存草稿</b><span>新任务默认同步装修结账草稿，主题保留未发布副本。发布结账配置需要单独选择并确认。</span></li>
+<li><b>保留已有装修</b><span>仅程序组件升级时跳过已核验的主题。店铺资料、商品表或 Logo 有变动时仍会提示审阅。</span></li></ul>
+<a class="mini" href="#screens/home"><img src="assets/v271/home.png" alt="店屿模拟批次"><span>查看新版工作台与结账选项 ↗</span></a></article>
+<article class="note" id="v2.7.0"><div class="tag">v2.7.0</div>
 <h3>1,200 件商品，四个品牌怎么分？</h3>
 <p>拖动滑块试算每个品牌的件数。同一商品的变体和图片续行始终一起分配。示例按四个品牌等量抽取，品牌之间不重复。</p>
 <div class="allocation">
@@ -86,6 +93,6 @@
 </div></section>
 <section class="wrap bottom"><div><small>03　/　WORKFLOW</small><h2>从五家店开始</h2><p>回到 v1.1.0 的法国市场示例，找出哪家店还缺配送和退货资料。</p></div><a class="secondary" href="walkthrough.html">体验四步流程 ↗</a></section>
 </main>
-<footer><div class="wrap"><b>Shopify Studio</b><p>独立开发项目，未获 Shopify 官方背书。公开演示仅使用示例数据，不收集登录资料，不连接真实店铺。<br>副本巡检只检查首页，链接仅核对地址，不验证下单或支付。成本与评分均为模拟示例。</p><a href="#screens">回到顶部 ↑</a></div></footer>
+<footer><div class="wrap"><b>ShopIsle 店屿</b><p>独立开发项目，未获 Shopify 官方背书。公开演示仅使用示例数据，不收集登录资料，不连接真实店铺。<br>副本巡检只检查首页，链接仅核对地址，不验证下单或支付。成本与评分均为模拟示例。</p><a href="#screens">回到顶部 ↑</a></div></footer>
 <dialog aria-label="查看大图" id="viewer"><div class="viewerBar"><strong id="viewTitle"></strong><button id="close" aria-label="关闭大图">关闭　×</button></div><div id="imagePort"><img id="viewImage" alt=""></div><div class="viewerBar" id="viewNav"><button id="left">← 上一张</button><button id="swap">切换到手机</button><button id="right">下一张 →</button></div></dialog>
 </body></html>

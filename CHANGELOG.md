@@ -1,6 +1,6 @@
 # ShopIsle 店屿 版本演进
 
-[返回公开演示](https://yyywlei.github.io/shopify-studio-showcase/)　·　[查看时间线](https://yyywlei.github.io/shopify-studio-showcase/#versions)　·　[查看当前界面](https://yyywlei.github.io/shopify-studio-showcase/#screens)
+[返回公开演示](https://yyywlei.github.io/ShopIsle/)　·　[查看时间线](https://yyywlei.github.io/ShopIsle/#versions)　·　[查看当前界面](https://yyywlei.github.io/ShopIsle/#screens)
 
 从 v1.1.0 的五店演示开始，下面按功能出现的顺序记录工作台的变化。v1.2.0 至 v1.9.5 是本地开发里程碑，依据各版随附说明整理。这里只列有记录的版本，v2.0.0 之后的多项改进合并到 v2.4.0，未单独发行中间版本。
 
@@ -12,7 +12,7 @@
 
 当时支持 36 套主题版式和 7 组市场与语言，涵盖法语、德语、意大利语、西班牙语、葡萄牙语、荷兰语与英语。每店规划 12 类页面，包括销售条款、配送政策、退换货政策、常见问题和联系页等。
 
-[体验早期四步演示](https://yyywlei.github.io/shopify-studio-showcase/walkthrough.html)　·　[查看原版工作台](assets/workbench.png)
+[体验早期四步演示](https://yyywlei.github.io/ShopIsle/walkthrough.html)　·　[查看原版工作台](assets/workbench.png)
 
 ![早期页面校验界面，配送和退换货页面分别标出缺项](assets/pages.png)
 
@@ -95,7 +95,7 @@
 - **更灵活地安排工作区。** 增加深色、浅色和跟随系统模式，可调整列表密度、列宽、可见列和常用入口，记住窗口大小。
 - **减少重复读取与提交。** 批次预检在后台复用本轮资料，写入前仍重新核对。完整与单店恢复会保留通过归属校验的结账操作记录。更换标志后仍可先核对上次发布结果。
 
-[对照新增版式的双端效果](https://yyywlei.github.io/shopify-studio-showcase/#templates)　·　[智能选模](assets/v24/recommend.png)　·　[深色工作台](assets/v24/dark.png)　·　[成本中心](assets/v24/costs.png)
+[对照新增版式的双端效果](https://yyywlei.github.io/ShopIsle/#templates)　·　[智能选模](assets/v24/recommend.png)　·　[深色工作台](assets/v24/dark.png)　·　[成本中心](assets/v24/costs.png)
 
 | 电脑模拟视口 | 手机模拟视口 |
 | --- | --- |

@@ -11,7 +11,7 @@
 <nav aria-label="主导航"><div class="wrap navrow">
 <a class="brand" href="#screens"><img width="35" height="35" src="assets/studio.svg" alt="">ShopIsle 店屿</a>
 <div class="navlinks"><a href="#versions">版本历程</a><a href="#templates">模板画廊</a><a href="walkthrough.html">流程演示</a></div>
-<a class="git" href="https://github.com/YYYWlei/shopify-studio-showcase">GitHub ↗</a></div></nav>
+<a class="git" href="https://github.com/YYYWlei/ShopIsle">GitHub ↗</a></div></nav>
 <main>
 <header id="screens"><div class="wrap hero">
 <div class="intro"><div class="eyebrow"><span class="tag">v2.7.1</span> WINDOWS 多店铺建站工作台</div>
@@ -28,7 +28,7 @@
 </div></header>
 <section class="wrap chapter" id="versions">
 <div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 20 个版本的变化。包含本地开发里程碑。</p></div>
-<a class="arrow" href="https://github.com/YYYWlei/shopify-studio-showcase/blob/main/CHANGELOG.md">完整版本记录 ↗</a></div>
+<a class="arrow" href="https://github.com/YYYWlei/ShopIsle/blob/main/CHANGELOG.md">完整版本记录 ↗</a></div>
 <div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.7.1" data-release="v2.7.1"><span>v2.7.1</span><b>店屿与结账草稿</b></a>
 <a href="#v2.7.0" data-release="v2.7.0"><span>v2.7.0</span><b>商品分配与装修核验</b></a>
 <a href="#v2.4.1" data-release="v2.4.1"><span>v2.4.1</span><b>截图定位与故障恢复</b></a>
@@ -76,7 +76,7 @@
 <article class="note" id="v1.9.7"><div class="tag">v1.9.7</div><h3>从 36 套到 42 套</h3><p>艺廊单品、夜幕画刊、数码矩阵、暖木长廊、鲜果拼盘和色谱橱窗加入模板库。</p><ul><li><b>版式速选</b><span>添加和编辑店铺时，可以从六款首屏示意图直接选择。</span></li><li><b>批量处理</b><span>表格只刷新有变化的行，不同店铺的独立任务优先并行。</span></li><li><b>断点保护</b><span>备份按块读写。先保存结账核验结果，再清理回执。</span></li></ul><button class="mini capture" aria-label="放大v1.9.7 新增的艺廊单品首屏示例" data-pic="assets/v197/gallery.png"><img loading="lazy" src="assets/v197/gallery.png" alt="v1.9.7 新增的艺廊单品首屏示例"><span>v1.9.7 新增的艺廊单品首屏示例　↗</span></button><a class="arrow" href="#screens/gallery">查看新版模板中心　↗</a></article>
 <article class="note" id="v1.9.6"><div class="tag">v1.9.6</div><h3>让支付图标跟随店铺和市场</h3><p>同一品牌在不同市场可用的支付方式可能不同。资料表负责顺序，实际展示还要看当前地区与币种。</p><ul><li><b>去重排序</b><span>按本店资料中填写的顺序去重，未识别的方式自动跳过。</span></li><li><b>按市场展示</b><span>仅展示 Shopify 在当前环境支持的支付图标，没有匹配项时保留版权信息。</span></li><li><b>增量应用</b><span>修改资料后可以单独更新主题副本，升级工作台不会直接修改店铺。</span></li></ul><a class="arrow" href="walkthrough.html">查看流程演示　↗</a></article>
 <article class="note" id="v1.9.0"><div class="tag">v1.9.0–1.9.5</div><h3>让中断的工作接得上</h3><p>任务中心按店铺跟踪进度。遇到保存超时，先确认上次操作是否成功。</p><ul><li><b>v1.9.0</b><span>跨批次搜索、暂停和调整优先顺序。支持按页续做、对比正文和单店恢复。</span></li><li><b>v1.9.1</b><span>页面保存后回读超时，重试读取，避免再次提交。</span></li><li><b>v1.9.2</b><span>比对已保存页面的身份、链接、正文和标签结构，指出冲突字段。</span></li><li><b>v1.9.3</b><span>结账草稿核验后可选择发布，主题仍保留为未发布副本。</span></li><li><b>v1.9.4</b><span>当时将核验后发布结账设为默认勾选。v2.0 起改为默认仅装修副本。</span></li><li><b>v1.9.5</b><span>识别发布确认弹窗，重试先核对原配置，状态不明确时交由人工确认。</span></li></ul><a class="arrow" href="assets/pages.png">查看早期页面示例　↗</a></article>
-<article class="note" id="v1.8.0"><div class="tag">v1.8.0</div><h3>只更新发生变化的文件</h3><p>工作台记录上次核验的文件，比较当前副本和新构建结果，保留人工修改。</p><ul><li><b>差异检查</b><span>历史基线缺失、出现人工修改或存在未确认写入时暂停覆盖。</span></li><li><b>并行任务</b><span>不同店铺可并行，共用店铺或授权环境的操作依次执行。</span></li><li><b>本地管理</b><span>增加装修规划、用量统计、备份恢复与质量检查。</span></li></ul><a class="arrow" href="https://github.com/YYYWlei/shopify-studio-showcase/blob/main/CHANGELOG.md">查看更新记录　↗</a></article>
+<article class="note" id="v1.8.0"><div class="tag">v1.8.0</div><h3>只更新发生变化的文件</h3><p>工作台记录上次核验的文件，比较当前副本和新构建结果，保留人工修改。</p><ul><li><b>差异检查</b><span>历史基线缺失、出现人工修改或存在未确认写入时暂停覆盖。</span></li><li><b>并行任务</b><span>不同店铺可并行，共用店铺或授权环境的操作依次执行。</span></li><li><b>本地管理</b><span>增加装修规划、用量统计、备份恢复与质量检查。</span></li></ul><a class="arrow" href="https://github.com/YYYWlei/ShopIsle/blob/main/CHANGELOG.md">查看更新记录　↗</a></article>
 <article class="note" id="v1.2.0"><div class="tag">v1.2.0–1.5.0</div><h3>把跨市场的重复工作拆成步骤</h3><p>先整理店铺资料，再规划页面、切换市场和核对待办。不同市场保留各自的副本和进度。</p><ul><li><b>v1.2.0</b><span>规划 12 类页面的标题、路径和分组，正文与主题分开记录进度。</span></li><li><b>v1.3.0</b><span>切换市场会新建独立批次，保留原批次。</span></li><li><b>v1.4.0</b><span>按品牌从表格中匹配店铺经营资料。</span></li><li><b>v1.4.1</b><span>按已核实的页面记录续做，导航中断后仅补核对。</span></li><li><b>v1.5.0</b><span>增加本地批次预检、历史版本和检查点，先处理未确认的提交。</span></li></ul><a class="arrow" href="assets/pages.png">查看页面示例　↗</a></article>
 <article class="note" id="v1.1.0"><div class="tag">v1.1.0</div><h3>从五家店的法国市场批次开始</h3><p>初版演示用五家虚构店铺，呈现从选店、准备主题、补齐页面资料到交付核对的四步流程。</p><ul><li><b>36 套版式</b><span>批次内优先分配较少使用的版式。</span></li><li><b>7 组市场</b><span>覆盖英语、葡萄牙语、德语、法语、荷兰语、意大利语和西班牙语。</span></li><li><b>12 类页面</b><span>逐页标记配送、退换货等资料缺项，保留已经完成的工作。</span></li></ul><button class="mini capture" aria-label="放大v1.1.0 演示批次中的五家虚构店铺" data-pic="assets/workbench.png"><img loading="lazy" src="assets/workbench.png" alt="v1.1.0 演示批次中的五家虚构店铺"><span>v1.1.0 演示批次中的五家虚构店铺　↗</span></button><a class="arrow" href="walkthrough.html">体验原版四步演示　↗</a></article></div></div>
 </section>

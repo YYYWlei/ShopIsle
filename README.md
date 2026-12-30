@@ -4,7 +4,7 @@
 
 *One workspace for many stores, each with its own identity.*
 
-**[打开交互演示](https://yyywlei.github.io/shopify-studio-showcase/)**　·　[浏览新增模板](https://yyywlei.github.io/shopify-studio-showcase/#templates)　·　[查看工作台界面](https://yyywlei.github.io/shopify-studio-showcase/#screens)　·　[回顾版本演进](https://yyywlei.github.io/shopify-studio-showcase/#versions)
+**[打开交互演示](https://yyywlei.github.io/ShopIsle/)**　·　[浏览新增模板](https://yyywlei.github.io/ShopIsle/#templates)　·　[查看工作台界面](https://yyywlei.github.io/ShopIsle/#screens)　·　[回顾版本演进](https://yyywlei.github.io/ShopIsle/#versions)
 
 从 v1.1.0 到 **v2.7.1**，首页版式由 36 套增至 100 套。现在可以为每家店比较三款候选方案，改版后再对照手机与电脑上的两次巡检截图。
 
@@ -17,7 +17,7 @@ ShopIsle 店屿 是面向跨境电商运营的 Windows 桌面工具。它把店�
 
 ![ShopIsle 店屿 · 示例批次](assets/v271/home.png)
 
-## [v2.7.0 · 试算商品分配](https://yyywlei.github.io/shopify-studio-showcase/#v2.7.0)
+## [v2.7.0 · 试算商品分配](https://yyywlei.github.io/ShopIsle/#v2.7.0)
 
 从 1,200 件商品中给四个品牌各分 200 件，还剩 400 件。桌面版支持逐品牌指定数量、均衡分类、保留变体和图片续行，并回读每份 XLSX 和 CSV。商品分配与装修读取互相独立。
 
@@ -27,7 +27,7 @@ P3 待办：用商品图片和多语言字幕批量生成宣传视频，视频�
 
 ![v2.4.1 店铺总览，展示模拟批次中的已核验、需核对和待处理店铺](assets/v241/home.png)
 
-## [v2.4.1 · 在截图上定位问题](https://yyywlei.github.io/shopify-studio-showcase/#v2.4.1)
+## [v2.4.1 · 在截图上定位问题](https://yyywlei.github.io/ShopIsle/#v2.4.1)
 
 左侧示例的首页按钮缺少有效链接。选中巡检记录，工作台会跳到对应位置并标出按钮。右侧对照另一版首页，可继续核对改版效果。截图与评分均来自本地模拟页面。
 
@@ -44,7 +44,7 @@ P3 待办：用商品图片和多语言字幕批量生成宣传视频，视频�
 | 估算批次成本 | 填写自己的单价，按店核对用量和预计费用，查看近 7 天或近 8 周的趋势。 |
 | 处理待办 | 点击状态卡筛选店铺，按组重试。切换模板时跳过未完成的任务，误选时可在当前会话撤销最近一次选模。 |
 
-[公开图库](https://yyywlei.github.io/shopify-studio-showcase/#templates)展示本次新增的 **58 款**版式，覆盖 **12 个行业**。每款都可对照电脑和手机首屏。示例使用虚构商品与插画，实际效果取决于店铺素材和主题设置。
+[公开图库](https://yyywlei.github.io/ShopIsle/#templates)展示本次新增的 **58 款**版式，覆盖 **12 个行业**。每款都可对照电脑和手机首屏。示例使用虚构商品与插画，实际效果取决于店铺素材和主题设置。
 
 ![智能选模界面，同一家模拟店铺可以并排比较三款首页方案](assets/v241/recommend.png)
 
@@ -52,7 +52,7 @@ P3 待办：用商品图片和多语言字幕批量生成宣传视频，视频�
 
 ## 从补齐一页资料，到对比两次改版
 
-[体验早期四步演示](https://yyywlei.github.io/shopify-studio-showcase/walkthrough.html)，跟随法国市场的虚构店铺 Rue-lin，找出配送政策与退换货页缺少的字段。其他店铺已经完成的进度会保留。
+[体验早期四步演示](https://yyywlei.github.io/ShopIsle/walkthrough.html)，跟随法国市场的虚构店铺 Rue-lin，找出配送政策与退换货页缺少的字段。其他店铺已经完成的进度会保留。
 
 | 版本 | 工作方式的变化 |
 | --- | --- |
@@ -61,7 +61,7 @@ P3 待办：用商品图片和多语言字幕批量生成宣传视频，视频�
 | [v2.0.0](assets/v20/home.png) | 状态卡直接筛选店铺，模板中心统一选款。默认仅装修副本，发布结账配置需明确选择。 |
 | [v2.4.0](assets/v24/home.png) | 加入三款推荐、双端巡检、截图对比和成本趋势，版式增至 100 款。 |
 | [v2.4.1](assets/v241/inspect.png) | 巡检可跳转到问题位置。增加批次排序、按范围导出和损坏批次提示。 |
-| [v2.7.0](https://yyywlei.github.io/shopify-studio-showcase/#v2.7.0) | 按品牌指定商品件数，加入主题增量检查和政策文档对照。 |
+| [v2.7.0](https://yyywlei.github.io/ShopIsle/#v2.7.0) | 按品牌指定商品件数，加入主题增量检查和政策文档对照。 |
 | [v2.7.1](assets/v271/home.png) | 采用 ShopIsle 店屿品牌，默认同步结账草稿，跳过已完成的主题。 |
 
 [逐版查看更新记录](CHANGELOG.md)　·　[查看早期页面缺项示例](assets/pages.png)

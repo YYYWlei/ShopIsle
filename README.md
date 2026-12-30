@@ -2,13 +2,21 @@
 
 **[打开交互演示](https://yyywlei.github.io/shopify-studio-showcase/)**　·　[浏览新增模板](https://yyywlei.github.io/shopify-studio-showcase/#templates)　·　[查看工作台界面](https://yyywlei.github.io/shopify-studio-showcase/#screens)　·　[回顾版本演进](https://yyywlei.github.io/shopify-studio-showcase/#versions)
 
-从 v1.1.0 到 **v2.4.0**，首页版式由 36 套增至 100 套。现在可以为每家店比较三款候选方案，改版后再对照手机与电脑上的两次巡检截图。
+从 v1.1.0 到 **v2.4.1**，首页版式由 36 套增至 100 套。现在可以为每家店比较三款候选方案，改版后再对照手机与电脑上的两次巡检截图。
 
 Shopify Studio 是面向跨境电商运营的 Windows 桌面工具。它把店铺资料、主题副本、多语言页面和结账配置放在同一个批次里，分别记录每家店、每个步骤的进度。
 
-![v2.4.0 店铺总览，展示模拟批次中的已核验、需核对和待处理店铺](assets/v24/home.png)
+![v2.4.1 店铺总览，展示模拟批次中的已核验、需核对和待处理店铺](assets/v241/home.png)
 
-## v2.4.0 有哪些变化
+## [v2.4.1 · 在截图上定位问题](https://yyywlei.github.io/shopify-studio-showcase/#v2.4.1)
+
+左侧示例的首页按钮缺少有效链接。选中巡检记录，工作台会跳到对应位置并标出按钮。右侧对照另一版首页，可继续核对改版效果。截图与评分均来自本地模拟页面。
+
+[![手机视口的两次模拟巡检记录，红框定位左侧异常按钮](assets/v241/inspect-mobile.png)](assets/v241/inspect-mobile.png)
+
+新版还支持按列排序、导出当前范围、识别重复样图和提示图位缺口。[查看 18 个版本的更新记录](CHANGELOG.md)。
+
+## 2.4 系列功能
 
 | 运营任务 | 在工作台里怎么做 |
 | --- | --- |
@@ -19,9 +27,9 @@ Shopify Studio 是面向跨境电商运营的 Windows 桌面工具。它把店�
 
 [公开图库](https://yyywlei.github.io/shopify-studio-showcase/#templates)展示本次新增的 **58 款**版式，覆盖 **12 个行业**。每款都可对照电脑和手机首屏。示例使用虚构商品与插画，实际效果取决于店铺素材和主题设置。
 
-![智能选模界面，同一家模拟店铺可以并排比较三款首页方案](assets/v24/recommend.png)
+![智能选模界面，同一家模拟店铺可以并排比较三款首页方案](assets/v241/recommend.png)
 
-[模板中心](assets/v24/gallery.png)　·　[深色模式](assets/v24/dark.png)　·　[电脑端巡检](assets/v24/inspect.png)　·　[手机端巡检](assets/v24/inspect-mobile.png)　·　[成本中心](assets/v24/costs.png)
+[模板中心](assets/v24/gallery.png)　·　[深色模式](assets/v241/dark.png)　·　[电脑端巡检](assets/v241/inspect.png)　·　[手机端巡检](assets/v241/inspect-mobile.png)　·　[成本中心](assets/v24/costs.png)
 
 ## 从补齐一页资料，到对比两次改版
 
@@ -33,6 +41,7 @@ Shopify Studio 是面向跨境电商运营的 Windows 桌面工具。它把店�
 | v1.2.0 至 v1.9.7 | 逐步加入市场切换、批次预检、断点续做、主题增量更新和结账结果核对。版式增至 42 款。 |
 | [v2.0.0](assets/v20/home.png) | 状态卡直接筛选店铺，模板中心统一选款。默认仅装修副本，发布结账配置需明确选择。 |
 | [v2.4.0](assets/v24/home.png) | 加入三款推荐、双端巡检、截图对比和成本趋势，版式增至 100 款。 |
+| [v2.4.1](assets/v241/inspect.png) | 巡检可跳转到问题位置。增加批次排序、按范围导出和损坏批次提示。 |
 
 [逐版查看更新记录](CHANGELOG.md)　·　[查看早期页面缺项示例](assets/pages.png)
 

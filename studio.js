@@ -1,19 +1,23 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const screens=[
-  ['home','总览','按状态筛选店铺，重试只处理勾选范围或当前列表。'],
+  ['home','总览','按正文进度排序，先看哪些店铺还有内容待补。'],
   ['dark','深色','深色界面配合紧凑行高，让同一屏放下更多店铺。'],
   ['gallery','模板','100 套首页版式，可按行业、图位和名称筛选。'],
-  ['recommend','选模','为每家店推荐三款版式，按需使用参考图配色或 AI 精排。'],
-  ['inspect','桌面巡检','对比两次桌面巡检截图，定位图片和排版问题。'],
-  ['inspect-mobile','手机巡检','用 390 × 844 模拟视口复查手机首屏。'],
+  ['recommend','选模','两张独立样图，三种候选版式，图位缺口逐款列出。'],
+  ['inspect','桌面巡检','旧版示例按钮留了空链接，红框标出了具体位置。'],
+  ['inspect-mobile','手机巡检','切换到 390 × 844 模拟视口，核对同一处按钮。'],
   ['costs','成本','根据自填单价估算用量成本，查看近七天或八周走势。']
 ];
+function screenshot(key){
+  const group=['home','dark','recommend','inspect','inspect-mobile'].includes(key)?'v241':'v24';
+  return 'assets/'+group+'/'+key+'.png';
+}
 let current=0;
 function showScreen(idx){
   current=(idx+screens.length)%screens.length;
   const [key,name,caption]=screens[current];
-  $('#screenImage').src='assets/v24/'+key+'.png';
+  $('#screenImage').src=screenshot(key);
   $('#screenImage').alt='Shopify Studio 2.4 · '+name+'界面';
   $('#screenCaption').textContent='桌面实拍 · 模拟数据　'+caption;
   $$('#screenTabs button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
@@ -112,7 +116,7 @@ function viewer(){
     $('#swap').textContent=side==='d'?'切换到手机':'切换到电脑';
   }else if(mode==='screen'){
     const [key,name]=screens[position];
-    url='assets/v24/'+key+'.png';title=name+' · 桌面实拍（演示数据）';
+    url=screenshot(key);title=name+' · 桌面实拍（演示数据）';
   }else{title=single.title;url=single.url}
   $('#viewTitle').textContent=title;$('#viewImage').alt=title;$('#viewImage').src=url;
   $('#imagePort').classList.remove('native');

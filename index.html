@@ -3,9 +3,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102338">
 <meta name="description" content="Shopify Studio 多店铺建站工作台的版本历程与桌面实拍。体验 v2.4.0 新增的 58 款首页版式，按行业筛选并切换电脑与手机视图。">
-<title>Shopify Studio v2.4.0 · 版本历程与交互演示</title>
+<title>Shopify Studio v2.4.1 · 版本历程与交互演示</title>
 <link rel="stylesheet" href="studio.css"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
-<script defer src="catalog.js"></script><script defer src="studio.js"></script>
+<script defer src="catalog.js"></script><script defer src="studio.js?v=241"></script>
 </head><body>
 <a href="#versions" class="skip">跳到版本历程</a>
 <nav aria-label="主导航"><div class="wrap navrow">
@@ -14,22 +14,23 @@
 <a class="git" href="https://github.com/YYYWlei/shopify-studio-showcase">GitHub ↗</a></div></nav>
 <main>
 <header id="screens"><div class="wrap hero">
-<div class="intro"><div class="eyebrow"><span class="tag">v2.4.0</span> WINDOWS 桌面应用</div>
+<div class="intro"><div class="eyebrow"><span class="tag">v2.4.1</span> WINDOWS 桌面应用</div>
 <h1>Shopify 多店铺<br><em>建站工作台</em></h1>
-<p>在一个批次里跟踪每家店的进度。从商品选模、准备多语言页面，到对比改版前后的首页截图。</p>
+<p>在一个批次里跟踪多家店铺。按商品挑选版式，对比改版前后的首页，直接在截图上找到需要修正的按钮。</p>
 <div class="buttons"><a class="primary" href="#versions">查看版本更新 <span aria-hidden="true">↓</span></a><a class="secondary" href="#templates">浏览新增版式 <span aria-hidden="true">↗</span></a></div>
 <div class="stats"><div><strong>100</strong>首页版式</div><div><strong>12</strong>行业分类</div><div><strong>7</strong>市场语言组合</div></div>
 </div>
 <div class="product">
 <div class="tabs" id="screenTabs" role="group" aria-label="切换功能截图"></div>
-<button id="screenButton" class="capture" aria-label="放大当前工作台截图"><img id="screenImage" width="1380" height="820" src="assets/v24/home.png" alt="店铺总览"><span class="zoom" aria-hidden="true">↗</span></button>
+<button id="screenButton" class="capture" aria-label="放大当前工作台截图"><img id="screenImage" width="1380" height="820" src="assets/v241/home.png" alt="店铺总览"><span class="zoom" aria-hidden="true">↗</span></button>
 <p class="caption" id="screenCaption" aria-live="polite">桌面截图使用演示数据，页面不连接店铺。</p>
 </div>
 </div></header>
 <section class="wrap chapter" id="versions">
-<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回看每一步改动。以下包含本地开发里程碑。</p></div>
+<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 18 个版本的变化。包含本地开发里程碑。</p></div>
 <a class="arrow" href="https://github.com/YYYWlei/shopify-studio-showcase/blob/main/CHANGELOG.md">完整版本记录 ↗</a></div>
-<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.4.0" data-release="v2.4.0"><span>v2.4.0</span><b>智能选模与双端巡检</b></a>
+<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.4.1" data-release="v2.4.1"><span>v2.4.1</span><b>截图定位与故障恢复</b></a>
+<a href="#v2.4.0" data-release="v2.4.0"><span>v2.4.0</span><b>智能选模与双端巡检</b></a>
 <a href="#v2.0.0" data-release="v2.0.0"><span>v2.0.0</span><b>店铺总览与模板中心</b></a>
 <a href="#v1.9.7" data-release="v1.9.7"><span>v1.9.7</span><b>六款首屏与批量提速</b></a>
 <a href="#v1.9.6" data-release="v1.9.6"><span>v1.9.6</span><b>页脚支付方式</b></a>
@@ -37,7 +38,18 @@
 <a href="#v1.8.0" data-release="v1.8.0"><span>v1.8.0</span><b>增量更新与并行管理</b></a>
 <a href="#v1.2.0" data-release="v1.2.0"><span>v1.2.0–1.5.0</span><b>市场切换与批次预检</b></a>
 <a href="#v1.1.0" data-release="v1.1.0"><span>v1.1.0</span><b>早期交互演示</b></a></div>
-<div id="notes"><article class="note" id="v2.4.0"><div class="tag">v2.4.0　·　当前版本</div><h3>从选版式到对比改版效果</h3><p>先从三套候选里选出适合商品的首页，再用桌面和手机两种尺寸复查同一店铺的前后变化。</p><ul><li><b>新增 58 套</b><span>首页版式从 42 套增至 100 套，可按 12 个行业、图位数和名称筛选。</span></li><li><b>智能选模</b><span>按商品品类、图数和比例推荐三款。可用本地参考图匹配配色，也能单独确认使用 AI 精排。</span></li><li><b>截图对比</b><span>只读巡检未发布副本首页，检查破图、横向溢出、占位文字和按钮遮挡。首次留存基线，后续对比同店截图。</span></li><li><b>成本中心</b><span>按自填单价估算各店用量与费用，查看近 7 天或 8 周走势。</span></li><li><b>操作保护</b><span>支持撤销最近一次本地选模，备份保留可核对的结账操作记录。增加深色模式、列宽和快捷入口设置。</span></li></ul><button class="mini capture" aria-label="放大同一家示例店铺的两次桌面巡检" data-pic="assets/v24/inspect.png"><img loading="lazy" src="assets/v24/inspect.png" alt="同一家示例店铺的两次桌面巡检"><span>同一家示例店铺的两次桌面巡检　↗</span></button><a class="arrow" href="#templates">查看新版式　↗</a></article>
+<div id="notes"><article class="note" id="v2.4.1"><div class="tag">v2.4.1　·　当前版本</div>
+<h3>在截图上找到出问题的按钮</h3>
+<p>示例店铺的首页有一个空链接。选择巡检报告中的问题，截图会滚动到对应的按钮，并用编号框标出它的位置。</p>
+<ul>
+<li><b>巡检定位</b><span>可标记破图、遮挡、横向溢出、异常链接、疑似占位文案和跨店标识。临时标记不会改变历史截图。</span></li>
+<li><b>智能选模</b><span>合并重复样图，列出图位缺口。没有足够依据时留给用户点选，批量应用会跳过未选款的店铺。</span></li>
+<li><b>批次管理</b><span>按正文进度等列排序，单独导出勾选或筛选范围。某个批次损坏时，其他完好批次仍可打开。</span></li>
+<li><b>备份恢复</b><span>同名品牌按批次和店铺分别关联 Logo。完整备份可迁移外观、收藏和成本单价。</span></li>
+</ul>
+<button class="mini capture" aria-label="放大手机端异常链接定位示例" data-pic="assets/v241/inspect-mobile.png"><img loading="lazy" src="assets/v241/inspect-mobile.png" alt="手机端模拟巡检的红框标出一个空链接"><span>手机端对比 · 放大查看异常按钮　↗</span></button>
+<a class="arrow" href="#screens/inspect">切换到桌面巡检 ↗</a></article>
+<article class="note" id="v2.4.0"><div class="tag">v2.4.0</div><h3>从选版式到对比改版效果</h3><p>先从三套候选里选出适合商品的首页，再用桌面和手机两种尺寸复查同一店铺的前后变化。</p><ul><li><b>新增 58 套</b><span>首页版式从 42 套增至 100 套，可按 12 个行业、图位数和名称筛选。</span></li><li><b>智能选模</b><span>按商品品类、图数和比例推荐三款。可用本地参考图匹配配色，也能单独确认使用 AI 精排。</span></li><li><b>截图对比</b><span>只读巡检未发布副本首页，检查破图、横向溢出、占位文字和按钮遮挡。首次留存基线，后续对比同店截图。</span></li><li><b>成本中心</b><span>按自填单价估算各店用量与费用，查看近 7 天或 8 周走势。</span></li><li><b>操作保护</b><span>支持撤销最近一次本地选模，备份保留可核对的结账操作记录。增加深色模式、列宽和快捷入口设置。</span></li></ul><button class="mini capture" aria-label="放大同一家示例店铺的两次桌面巡检" data-pic="assets/v24/inspect.png"><img loading="lazy" src="assets/v24/inspect.png" alt="同一家示例店铺的两次桌面巡检"><span>同一家示例店铺的两次桌面巡检　↗</span></button><a class="arrow" href="#templates">查看新版式　↗</a></article>
 <article class="note" id="v2.0.0"><div class="tag">v2.0.0</div><h3>把同一批店铺的进度放到一屏</h3><p>原来要逐行查找的待办，现在点击状态卡就能筛出。全选仅覆盖当前列表，被筛掉的店铺会取消勾选。</p><ul><li><b>店铺总览</b><span>按品牌、邮箱、域名和版式组合搜索，定位异常店铺。</span></li><li><b>模板中心</b><span>42 套版式都能看缩略图，支持收藏、筛选和批量应用。</span></li><li><b>执行方式</b><span>首页默认只装修副本。结账草稿和发布分开选择，重试不会扩大上次的授权。</span></li><li><b>装修规划</b><span>相似度计算移到后台，可以停止任务或导出完整对比。</span></li></ul><button class="mini capture" aria-label="放大v2.0.0 的批次总览与状态卡" data-pic="assets/v20/home.png"><img loading="lazy" src="assets/v20/home.png" alt="v2.0.0 的批次总览与状态卡"><span>v2.0.0 的批次总览与状态卡　↗</span></button><a class="arrow" href="assets/v20/gallery.png">查看当时的模板中心　↗</a></article>
 <article class="note" id="v1.9.7"><div class="tag">v1.9.7</div><h3>从 36 套到 42 套</h3><p>艺廊单品、夜幕画刊、数码矩阵、暖木长廊、鲜果拼盘和色谱橱窗加入模板库。</p><ul><li><b>版式速选</b><span>添加和编辑店铺时，可以从六款首屏示意图直接选择。</span></li><li><b>批量处理</b><span>表格只刷新有变化的行，不同店铺的独立任务优先并行。</span></li><li><b>断点保护</b><span>备份按块读写。先保存结账核验结果，再清理回执。</span></li></ul><button class="mini capture" aria-label="放大v1.9.7 新增的艺廊单品首屏示例" data-pic="assets/v197/gallery.png"><img loading="lazy" src="assets/v197/gallery.png" alt="v1.9.7 新增的艺廊单品首屏示例"><span>v1.9.7 新增的艺廊单品首屏示例　↗</span></button><a class="arrow" href="#screens/gallery">查看新版模板中心　↗</a></article>
 <article class="note" id="v1.9.6"><div class="tag">v1.9.6</div><h3>让支付图标跟随店铺和市场</h3><p>同一品牌在不同市场可用的支付方式可能不同。资料表负责顺序，实际展示还要看当前地区与币种。</p><ul><li><b>去重排序</b><span>按本店资料中填写的顺序去重，未识别的方式自动跳过。</span></li><li><b>按市场展示</b><span>仅展示 Shopify 在当前环境支持的支付图标，没有匹配项时保留版权信息。</span></li><li><b>增量应用</b><span>修改资料后可以单独更新主题副本，升级工作台不会直接修改店铺。</span></li></ul><a class="arrow" href="walkthrough.html">查看流程演示　↗</a></article>

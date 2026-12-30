@@ -2,10 +2,10 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102338">
-<meta name="description" content="Shopify Studio 多店铺建站工作台的版本历程与桌面实拍。体验 v2.4.0 新增的 58 款首页版式，按行业筛选并切换电脑与手机视图。">
-<title>Shopify Studio v2.4.1 · 版本历程与交互演示</title>
-<link rel="stylesheet" href="studio.css"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
-<script defer src="catalog.js"></script><script defer src="studio.js?v=241"></script>
+<meta name="description" content="Shopify Studio 多店铺建站工作台的版本历程与桌面实拍。体验 v2.7.0 商品分配示例，浏览首页版式，按行业筛选并切换电脑与手机视图。">
+<title>Shopify Studio v2.7.0 · 版本历程与交互演示</title>
+<link rel="stylesheet" href="studio.css?v=270"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
+<script defer src="catalog.js"></script><script defer src="studio.js?v=270"></script>
 </head><body>
 <a href="#versions" class="skip">跳到版本历程</a>
 <nav aria-label="主导航"><div class="wrap navrow">
@@ -14,9 +14,9 @@
 <a class="git" href="https://github.com/YYYWlei/shopify-studio-showcase">GitHub ↗</a></div></nav>
 <main>
 <header id="screens"><div class="wrap hero">
-<div class="intro"><div class="eyebrow"><span class="tag">v2.4.1</span> WINDOWS 桌面应用</div>
+<div class="intro"><div class="eyebrow"><span class="tag">v2.7.0</span> WINDOWS 桌面应用</div>
 <h1>Shopify 多店铺<br><em>建站工作台</em></h1>
-<p>在一个批次里跟踪多家店铺。按商品挑选版式，对比改版前后的首页，直接在截图上找到需要修正的按钮。</p>
+<p>按品牌分配商品，为每家店挑选版式。装修前后核对主题代码与政策信息，按店跟踪进度。</p>
 <div class="buttons"><a class="primary" href="#versions">查看版本更新 <span aria-hidden="true">↓</span></a><a class="secondary" href="#templates">浏览新增版式 <span aria-hidden="true">↗</span></a></div>
 <div class="stats"><div><strong>100</strong>首页版式</div><div><strong>12</strong>行业分类</div><div><strong>7</strong>市场语言组合</div></div>
 </div>
@@ -27,9 +27,10 @@
 </div>
 </div></header>
 <section class="wrap chapter" id="versions">
-<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 18 个版本的变化。包含本地开发里程碑。</p></div>
+<div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>从 36 套到 100 套，回顾 19 个版本的变化。包含本地开发里程碑。</p></div>
 <a class="arrow" href="https://github.com/YYYWlei/shopify-studio-showcase/blob/main/CHANGELOG.md">完整版本记录 ↗</a></div>
-<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.4.1" data-release="v2.4.1"><span>v2.4.1</span><b>截图定位与故障恢复</b></a>
+<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.7.0" data-release="v2.7.0"><span>v2.7.0</span><b>商品分配与装修核验</b></a>
+<a href="#v2.4.1" data-release="v2.4.1"><span>v2.4.1</span><b>截图定位与故障恢复</b></a>
 <a href="#v2.4.0" data-release="v2.4.0"><span>v2.4.0</span><b>智能选模与双端巡检</b></a>
 <a href="#v2.0.0" data-release="v2.0.0"><span>v2.0.0</span><b>店铺总览与模板中心</b></a>
 <a href="#v1.9.7" data-release="v1.9.7"><span>v1.9.7</span><b>六款首屏与批量提速</b></a>
@@ -38,7 +39,21 @@
 <a href="#v1.8.0" data-release="v1.8.0"><span>v1.8.0</span><b>增量更新与并行管理</b></a>
 <a href="#v1.2.0" data-release="v1.2.0"><span>v1.2.0–1.5.0</span><b>市场切换与批次预检</b></a>
 <a href="#v1.1.0" data-release="v1.1.0"><span>v1.1.0</span><b>早期交互演示</b></a></div>
-<div id="notes"><article class="note" id="v2.4.1"><div class="tag">v2.4.1　·　当前版本</div>
+<div id="notes"><article class="note" id="v2.7.0"><div class="tag">v2.7.0　·　当前版本</div>
+<h3>1,200 件商品，四个品牌怎么分？</h3>
+<p>拖动滑块试算每个品牌的件数。同一商品的变体和图片续行始终一起分配。示例按四个品牌等量抽取，品牌之间不重复。</p>
+<div class="allocation">
+<label for="amount">每个品牌 <strong id="each">200</strong> 件</label>
+<input type="range" id="amount" min="1" max="300" value="200">
+<output for="amount" id="summary" aria-live="polite">共分配 800 件，剩余 400 件</output>
+</div>
+<ul>
+<li><b>独立分配</b><span>桌面版可逐品牌填数量，按分类均衡抽取，分别生成 XLSX 和 CSV。装修仍使用原来的商品来源。</span></li>
+<li><b>选模与预览</b><span>参考历史方案和商品图片比例，分别调整电脑与手机的图片焦点。</span></li>
+<li><b>装修核验</b><span>对比主题修改前后的代码检查结果，拦截新增错误。核对政策正文，支持 Word 和文字版 PDF 对照。</span></li>
+</ul>
+<p><b>P3 待办</b>　用商品图片和多语言字幕批量生成宣传视频，视频任务独立运行。</p></article>
+<article class="note" id="v2.4.1"><div class="tag">v2.4.1</div>
 <h3>在截图上找到出问题的按钮</h3>
 <p>示例店铺的首页有一个空链接。选择巡检报告中的问题，截图会滚动到对应的按钮，并用编号框标出它的位置。</p>
 <ul>

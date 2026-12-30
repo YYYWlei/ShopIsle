@@ -145,3 +145,13 @@ dialog.addEventListener('keydown',e=>{
 });
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 renderCards();route();
+const amount=document.getElementById('amount');
+if(amount){
+  const refreshAllocation=()=>{
+    const count=Number(amount.value);
+    document.getElementById('each').textContent=count;
+    document.getElementById('summary').textContent='共分配 '+count*4+' 件，剩余 '+(1200-count*4)+' 件';
+  };
+  amount.addEventListener('input',refreshAllocation);
+  refreshAllocation();
+}

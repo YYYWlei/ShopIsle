@@ -63,3 +63,7 @@ dialog{border:none;background:#102333;color:white;border-radius:16px;padding:0;w
 .filters{gap:10px}.filters label{width:100%}.filters select,.filters input{min-width:0;width:0;flex:1}#clear{font-size:13px;min-height:36px;padding:5px 12px}.total{margin-left:auto}
 #grid{grid-template-columns:1fr}.mobile .thumb{aspect-ratio:1.05}.pager{gap:12px}.pager button{font-size:13px;min-height:40px;padding:8px 12px}.viewerBar{padding:8px 10px;font-size:13px}.viewerBar button{font-size:13px;padding:6px 9px}.viewerBar strong{max-width:72%}.viewerBar #swap{padding:6px 8px}.zoom{width:25px;height:25px;font-size:16px}.bottom{padding:42px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.allocation{display:grid;gap:8px;margin:20px 0;padding:18px 22px;border-radius:14px;background:#edf6f2;color:#174d45}
+.allocation strong{font-size:24px;font-variant-numeric:tabular-nums}
+.allocation input{width:100%;margin:0;accent-color:#126653;cursor:pointer}
+.allocation output{font-size:14px;font-variant-numeric:tabular-nums}

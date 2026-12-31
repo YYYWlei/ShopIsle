@@ -6,6 +6,18 @@
 
 **[打开交互演示](https://yyywlei.github.io/ShopIsle/)**　·　[浏览版式示例](https://yyywlei.github.io/ShopIsle/#templates)　·　[查看工作台界面](https://yyywlei.github.io/ShopIsle/#screens)　·　[回顾版本演进](https://yyywlei.github.io/ShopIsle/#versions)
 
+## [v2.11.0 · 批量执行](https://yyywlei.github.io/ShopIsle/#v2.11.0)
+
+商品上传、首页 SEO 写入和店铺装修可独立勾选。预览匹配后按店执行，商品只新增草稿，提交结果不确定时先回读。首页 SEO 保存后直接生效。
+
+![批量执行 · 模拟店铺匹配预览](assets/v2110/batch.png)
+
+## [v2.10.0 · 待填品牌商品库](https://yyywlei.github.io/ShopIsle/#v2.10.0)
+
+导入编号文件夹，按粘贴的域名顺序分配商品。确认导出后记录已用编号，生成带品牌与 SKU 前缀的 Excel、Shopify CSV 和首页 SEO 文本。
+
+![商品库 · 模拟商品与域名](assets/v2110/library.png)
+
 ## [v2.9.0 · 新版店铺总览](https://yyywlei.github.io/ShopIsle/#v2.9.0)
 
 点击统计卡筛选店铺，按品牌首字定位，再对照正文和隐藏页的进度条。任务中心、设置和表单采用统一样式。[查看深色紧凑模式](assets/v290/dark.png)。

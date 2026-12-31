@@ -1,6 +1,8 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const screens=[
+  ['batch','批量执行','核对四家店铺的商品表和首页 SEO，再确认执行。'],
+  ['library','商品库','粘贴四个域名，预览编号 01–04 的分配结果。'],
   ['home','总览','16 家店铺中，10 家已核验，2 家执行中，2 家需核对，2 家待处理。'],
   ['dark','深色','深色界面配合紧凑行高，让同一屏放下更多店铺。'],
   ['gallery','模板','100 套首页版式，可按行业、图位和名称筛选。'],
@@ -10,7 +12,7 @@ const screens=[
   ['costs','成本','根据自填单价估算用量成本，查看近七天或八周走势。']
 ];
 function screenshot(key){
-  if(key==='home'||key==='dark')return 'assets/v290/'+key+'.png';
+  if(['batch','library','home','dark'].includes(key))return 'assets/v2110/'+key+'.png';
   const group=['home','dark','recommend','inspect','inspect-mobile'].includes(key)?'v241':'v24';
   return 'assets/'+group+'/'+key+'.png';
 }
@@ -20,7 +22,7 @@ function showScreen(idx){
   const [key,name,caption]=screens[current];
   $('#screenImage').src=screenshot(key);
   $('#screenImage').alt='ShopIsle 店屿 · '+name+'界面';
-  $('#screenCaption').textContent=(key==='home'||key==='dark'?'v2.9.0':'历史版本')+' · 模拟数据　'+caption;
+  $('#screenCaption').textContent=(['batch','library','home','dark'].includes(key)?'v2.11.0':'历史版本')+' · 模拟数据　'+caption;
   $$('#screenTabs button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
 }
 screens.forEach((row,i)=>{

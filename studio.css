@@ -74,3 +74,8 @@ dialog{border:none;background:#102333;color:white;border-radius:16px;padding:0;w
 .views290 button{color:var(--pine);text-align:left;cursor:zoom-in;font-weight:600}
 .views290 img{width:100%;height:auto;display:block;border-radius:8px;margin-bottom:10px;border:1px solid #cadbd9}
 .views290 button:hover img{border-color:var(--pine)}
+
+#screenTabs button{padding-inline:9px}
+#timeline a span{white-space:nowrap}
+#screenButton:has(img[src$="batch.png"]){aspect-ratio:1056/700}
+#screenButton:has(img[src$="library.png"]){aspect-ratio:1080/690}

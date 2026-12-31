@@ -1,5 +1,13 @@
 # ShopIsle 店屿 · 更新记录
 
+## [v2.11.0 · 批量执行](https://yyywlei.github.io/ShopIsle/#v2.11.0)
+
+商品上传、首页 SEO 写入和店铺装修可独立勾选。预览匹配后按店执行，商品只新增草稿，提交结果不确定时先回读。首页 SEO 保存后直接生效。
+
+## [v2.10.0 · 待填品牌商品库](https://yyywlei.github.io/ShopIsle/#v2.10.0)
+
+导入编号文件夹，按粘贴的域名顺序分配商品。确认导出后记录已用编号，生成带品牌与 SKU 前缀的 Excel、Shopify CSV 和首页 SEO 文本。
+
 ## [v2.9.0 · 店铺总览](https://yyywlei.github.io/ShopIsle/#v2.9.0)
 
 深青色侧栏搭配批次统计卡，列表新增品牌首字和正文、隐藏页进度条。统一常用窗口和表单样式，保留原有批次与外观偏好。

@@ -6,23 +6,34 @@
 
 **[打开交互演示](https://yyywlei.github.io/ShopIsle/)**　·　[浏览版式示例](https://yyywlei.github.io/ShopIsle/#templates)　·　[查看工作台界面](https://yyywlei.github.io/ShopIsle/#screens)　·　[回顾版本演进](https://yyywlei.github.io/ShopIsle/#versions)
 
+## [v2.13.0 · 后台政策发布](https://yyywlei.github.io/ShopIsle/#v2.13.0)
+
+单独勾选「后台政策发布」，按店匹配六项已核验自定义页。先备份，保存后回读正文、链接和发布状态。默认关闭，确认后会替换线上政策并关闭对应自动更新。隐藏页链接在公开前可能无法访问。
+
+![后台政策匹配预览 · 模拟数据](assets/v2130/policy.png)
+
+## [v2.12.0 · AdsPower 商品导入与系列核验](https://yyywlei.github.io/ShopIsle/#v2.12.0)
+
+商品上传和首页 SEO 可通过 AdsPower 后台执行。新增商品默认发布至所有销售渠道，也可选择草稿。按商品 ID 核对并补齐系列，核验后清理默认 Home page 系列。经营资料支持按域名匹配。
+
+![商品导入与系列核验 · 模拟数据](assets/v2130/batch.png)
+
 ## [v2.11.0 · 批量执行](https://yyywlei.github.io/ShopIsle/#v2.11.0)
 
-商品上传、首页 SEO 写入和店铺装修可独立勾选。预览匹配后按店执行，商品只新增草稿，提交结果不确定时先回读。首页 SEO 保存后直接生效。
+商品上传、首页 SEO 写入和店铺装修可独立勾选。预览匹配后按店执行，该版本只新增商品草稿，提交结果不确定时先回读。首页 SEO 保存后直接生效。
 
-![批量执行 · 模拟店铺匹配预览](assets/v2110/batch.png)
 
 ## [v2.10.0 · 待填品牌商品库](https://yyywlei.github.io/ShopIsle/#v2.10.0)
 
 导入编号文件夹，按粘贴的域名顺序分配商品。确认导出后记录已用编号，生成带品牌与 SKU 前缀的 Excel、Shopify CSV 和首页 SEO 文本。
 
-![商品库 · 模拟商品与域名](assets/v2110/library.png)
+![商品库 · 模拟商品与域名](assets/v2130/library.png)
 
 ## [v2.9.0 · 新版店铺总览](https://yyywlei.github.io/ShopIsle/#v2.9.0)
 
-点击统计卡筛选店铺，按品牌首字定位，再对照正文和隐藏页的进度条。任务中心、设置和表单采用统一样式。[查看深色紧凑模式](assets/v290/dark.png)。
+点击统计卡筛选店铺，按品牌首字定位，再对照正文和隐藏页的进度条。任务中心、设置和表单采用统一样式。[查看深色紧凑模式](assets/v2130/dark.png)。
 
-![ShopIsle 店屿 2.9.0 · 使用模拟店铺的桌面截图](assets/v290/home.png)
+![ShopIsle 店屿 2.13.0 · 使用模拟店铺的桌面截图](assets/v2130/home.png)
 
 ## [v2.8.0 · 20 组母版，100 套版式](https://yyywlei.github.io/ShopIsle/#v2.8.0)
 

@@ -2,10 +2,10 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102338">
-<meta name="description" content="ShopIsle 店屿 v2.13.0，查看后台政策发布、AdsPower 商品导入、系列核验和首页 SEO 的操作界面。">
-<title>ShopIsle 店屿 v2.13.0 · 版本历程与交互演示</title>
-<link rel="stylesheet" href="studio.css?v=2130"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
-<script defer src="catalog.js"></script><script defer src="studio.js?v=2130"></script>
+<meta name="description" content="ShopIsle 店屿 v2.14.0，查看基础设置差异预览、域名与运费核对、后台政策发布和商品导入流程。">
+<title>ShopIsle 店屿 v2.14.0 · 版本历程与交互演示</title>
+<link rel="stylesheet" href="studio.css?v=2140"><link rel="icon" href="assets/studio.svg" type="image/svg+xml">
+<script defer src="catalog.js"></script><script defer src="studio.js?v=2140"></script>
 </head><body>
 <a href="#versions" class="skip">跳到版本历程</a>
 <nav aria-label="主导航"><div class="wrap navrow">
@@ -14,7 +14,7 @@
 <a class="git" href="https://github.com/YYYWlei/ShopIsle">GitHub ↗</a></div></nav>
 <main>
 <header id="screens"><div class="wrap hero">
-<div class="intro"><div class="eyebrow"><span class="tag">v2.13.0</span> WINDOWS 多店铺建站工作台</div>
+<div class="intro"><div class="eyebrow"><span class="tag">v2.14.0</span> WINDOWS 多店铺建站工作台</div>
 <h1>ShopIsle <em>店屿</em></h1>
 <p><strong>一店一屿，自成风景。</strong><br><span lang="en">One workspace for many stores, each with its own identity.</span></p>
 <div class="buttons"><a class="primary" href="#versions">查看版本更新 <span aria-hidden="true">↓</span></a><a class="secondary" href="#templates">浏览首页版式 <span aria-hidden="true">↗</span></a></div>
@@ -22,14 +22,15 @@
 </div>
 <div class="product">
 <div class="tabs" id="screenTabs" role="group" aria-label="切换功能截图"></div>
-<button id="screenButton" class="capture" aria-label="放大当前工作台截图"><img id="screenImage" width="1080" height="710" src="assets/v2130/policy.png" alt="四家模拟店铺的后台政策匹配预览"><span class="zoom" aria-hidden="true">↗</span></button>
+<button id="screenButton" class="capture" aria-label="放大当前工作台截图"><img id="screenImage" width="1160" height="712" src="assets/v2140/settings.png" alt="店铺基础设置的地址、域名与运费差异预览"><span class="zoom" aria-hidden="true">↗</span></button>
 <p class="caption" id="screenCaption" aria-live="polite">桌面截图使用演示数据，页面不连接店铺。</p>
 </div>
 </div></header>
 <section class="wrap chapter" id="versions">
 <div class="sectionTitle"><div><small>01　/　CHANGELOG</small><h2>版本历程</h2><p>按系列查看主要变化，点选版本体验对应功能。</p></div>
 <a class="arrow" href="https://github.com/YYYWlei/ShopIsle/blob/main/CHANGELOG.md">更新摘要 ↗</a></div>
-<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.13.0" data-release="v2.13.0"><span>v2.13.0</span><b>后台政策发布</b></a>
+<div class="history"><div id="timeline" aria-label="按版本查看" role="group"><a href="#v2.14.0" data-release="v2.14.0"><span>v2.14.0</span><b>店铺基础设置</b></a>
+<a href="#v2.13.0" data-release="v2.13.0"><span>v2.13.0</span><b>后台政策发布</b></a>
 <a href="#v2.12.0" data-release="v2.12.0"><span>v2.12.0</span><b>商品导入与系列核验</b></a>
 <a href="#v2.11.0" data-release="v2.11.0"><span>v2.11.0</span><b>批量执行</b></a>
 <a href="#v2.10.0" data-release="v2.10.0"><span>v2.10.0</span><b>待填品牌商品库</b></a>
@@ -43,16 +44,23 @@
 <a href="#v1.2.0" data-release="v1.2.0"><span>v1.2–1.5</span><b>市场切换与批次预检</b></a>
 <a href="#v1.1.0" data-release="v1.1.0"><span>v1.1</span><b>早期交互演示</b></a>
 </div>
-<div id="notes"><article class="note" id="v2.13.0"><div class="tag">v2.13.0　·　当前版本</div>
+<div id="notes"><article class="note" id="v2.14.0"><div class="tag">v2.14.0　·　当前版本</div>
+<h3>先看每家店的差异，再决定改哪一项</h3>
+<p>勾选店铺，打开「基础设置」。工作台按原始域名匹配 AdsPower 窗口，把后台当前值和经营资料放在一起。可逐项核对店名、客服联系方式、公开地址、域名连接、主域名和配送运费。</p>
+<div class="views290"><button type="button" data-view="0"><img src="assets/v2140/settings.png" width="1160" height="712" alt="基础设置中选中一条运费规则，下方显示收费与免邮的金额边界">放大查看基础设置与运费边界　↗</button></div>
+<p>图中的模拟店铺在订单金额为 137.46 美元时收取 8.66 美元运费，达到 137.47 美元时免邮。真实后台若两档同名，工作台会暂停写入，请按区间核对。</p>
+<p><strong>所有写入项默认关闭。</strong> 选中并确认后才会备份、保存并回读。域名尚未通过 DNS 和 TLS 验证时，主域名切换会保持待核对。</p>
+</article>
+<article class="note" id="v2.13.0" hidden><div class="tag">v2.13.0　·　后台政策发布</div>
 <h3>把自定义页对应到六项后台政策</h3>
 <p>在「批量执行」中单独勾选「后台政策发布」，点击「预览匹配」。按店核对配送、退款、服务条款、联系信息、法律声明和隐私政策的来源页面与链接数量。</p>
-<div class="views290"><button type="button" data-view="0"><img src="assets/v2130/policy.png" width="1080" height="710" alt="六项政策的来源页面、目标栏目与链接数量">放大查看政策匹配预览　↗</button></div>
+<div class="views290"><button type="button" data-view="1"><img src="assets/v2140/policy.png" width="1080" height="710" alt="六项政策的来源页面、目标栏目与链接数量">放大查看政策匹配预览　↗</button></div>
 <p><strong>政策发布默认关闭。</strong>确认后先备份，再替换正式政策并关闭对应的自动更新。保存后逐项回读，核对正文、链接和发布状态。原有链接保留，隐藏页公开前可能无法访问。</p>
 </article>
 <article class="note" id="v2.12.0" hidden><div class="tag">v2.12.0　·　AdsPower</div>
 <h3>导入商品后，逐款核对所属系列</h3>
 <p>通过 AdsPower 已登录的店铺后台上传商品、填写首页 SEO，无需额外商品 API 授权。新增商品默认发布到所有销售渠道，取消勾选可只导入草稿。</p>
-<div class="views290"><button type="button" data-view="1"><img src="assets/v2130/batch.png" width="1080" height="710" alt="批量执行窗口中的全渠道发布选项、系列核验和首页 SEO">放大查看商品导入与系列核验　↗</button></div>
+<div class="views290"><button type="button" data-view="2"><img src="assets/v2140/batch.png" width="1080" height="710" alt="批量执行窗口中的全渠道发布选项、系列核验和首页 SEO">放大查看商品导入与系列核验　↗</button></div>
 <p>按商品编号核对系列，补建缺失系列并补入漏掉的商品。全部核验通过后才会清理默认的 Home page 系列，保留商品。导入经营资料时可留空品牌，按域名匹配。</p>
 </article>
 <article class="note" id="v2.11.0" hidden><div class="tag">v2.11.0　·　批量执行</div>
@@ -63,14 +71,14 @@
 <article class="note" id="v2.10.0" hidden><div class="tag">v2.10.0　·　商品分配</div>
 <h3>按域名顺序分配编号商品表</h3>
 <p>导入包含 01、02 等编号子目录的文件夹，每行粘贴一个域名。图中 17 份商品表里，前 4 份共 204 款，预览时仍然可用。确认导出后，下一批从 05 开始。</p>
-<div class="views290"><button type="button" data-view="2"><img src="assets/v2130/library.png" width="1080" height="690" alt="编号商品表、品牌、SKU 前缀和首页 SEO 预览">放大查看商品库界面　↗</button></div>
+<div class="views290"><button type="button" data-view="3"><img src="assets/v2140/library.png" width="1080" height="690" alt="编号商品表、品牌、SKU 前缀和首页 SEO 预览">放大查看商品库界面　↗</button></div>
 <p>每个品牌独立导出 Excel、Shopify CSV 和首页 SEO 文本。使用记录跨批次保留，重新导入时会跳过已用商品。</p></article>
 <article class="note" id="v2.9.0" hidden><div class="tag">v2.9.0　·　桌面界面</div>
 <h3>一眼看清哪家店还差哪一步</h3>
 <p>点击「需核对」筛出需要检查的店铺，再看正文和隐藏页两列。图中的 Oliva Studio 已完成 12 篇正文，隐藏页还差 1 页。切换到深色紧凑模式，同一屏可以查看更多店铺。</p>
 <div class="views290">
-<button type="button" data-view="3"><img src="assets/v2130/home.png" width="1440" height="900" alt="浅色店铺总览与逐店进度条">浅色 · 舒适行高　↗</button>
-<button type="button" data-view="4"><img src="assets/v2130/dark.png" width="1440" height="900" alt="深色店铺总览与紧凑列表">深色 · 紧凑行高　↗</button>
+<button type="button" data-view="4"><img src="assets/v2140/home.png" width="1440" height="900" alt="浅色店铺总览与逐店进度条">浅色 · 舒适行高　↗</button>
+<button type="button" data-view="5"><img src="assets/v2140/dark.png" width="1440" height="900" alt="深色店铺总览与紧凑列表">深色 · 紧凑行高　↗</button>
 </div><p class="diagramHint">点击放大桌面截图。所有店铺均为模拟数据。</p></article>
 <article class="note" id="v2.8.0" hidden><div class="tag">v2.8.0　·　模板设计</div>
 <h3>同一组母版，五种商品陈列</h3>
